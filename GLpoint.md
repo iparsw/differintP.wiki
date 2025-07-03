@@ -5,7 +5,7 @@
 
 `GLpoint` efficiently computes the Grünwald-Letnikov fractional derivative **at the endpoint** of a domain, using a fast single-pass recurrence. This method is especially useful when you only need the fractional derivative at a single point (typically the rightmost point of the discretized interval).
 
-This implementation leverages [[Numba](https://numba.pydata.org/)](https://numba.pydata.org/)’s just-in-time compilation to achieve near C-level performance, even for large arrays.
+This implementation leverages [[Numba](https://numba.pydata.org/)]’s just-in-time compilation to achieve near C-level performance, even for large arrays.
 
 ---
 
