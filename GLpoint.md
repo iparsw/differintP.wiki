@@ -79,7 +79,7 @@ GLpoint(
 
 ```python
 import numpy as np
-from differintP import [GL](https://chatgpt.com/c/GL)point
+from differintP import GLpoint
 
 # Fractional derivative of sqrt(x) at x = 1
 value = GLpoint(0.5, np.sqrt, 0., 1., 1000)

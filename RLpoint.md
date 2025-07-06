@@ -80,7 +80,7 @@ RLpoint(
 
 ```python
 import numpy as np
-from differintP import [RL](https://chatgpt.com/c/RL)point
+from differintP import RLpoint
 
 # Fractional integral/derivative of sqrt(x) at x = 1
 rl_value = RLpoint(0.5, np.sqrt, 0., 1., 100)
