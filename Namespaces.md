@@ -36,6 +36,8 @@ You have access to the following main functions and classes (as listed in `__all
 * `CaputoL2point`
 * `CaputoL2Cpoint`
 * `CaputoFromRLpoint`
+* `Weyl`
+* `Riesz`
 * `functions` (as a submodule)
 
 You can use them directly:
